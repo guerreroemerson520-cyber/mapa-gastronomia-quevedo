@@ -13,7 +13,6 @@ st.write("---")
 
 # 2. Base de datos con tus locales reales de Quevedo
 negocios = [
-    [
     {
         "nombre": "Bolones del Negro",
         "categoria": "Desayunos",
@@ -134,7 +133,6 @@ negocios = [
         "lon": -79.4610,
         "contacto": "+593 99 473 7623"
     }
-]
 ]
 
 # ⚠️ PEGA AQUÍ TU URL DE GOOGLE APPS SCRIPT QUE COPIASTE EN EL PASO 2
