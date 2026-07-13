@@ -13,40 +13,126 @@ st.write("---")
 
 # 2. Base de datos con tus locales reales de Quevedo
 negocios = [
+    [
     {
         "nombre": "Bolones del Negro",
         "categoria": "Desayunos",
         "descripcion": "El mejor bolon tradicional.",
-        "lat": -1.0214792179457879, "lon": -79.4613289806933,
-        "contacto": "Sin contacto"
+        "lat": -1.0214792179457879, 
+        "lon": -79.4613289806933,
+        "contacto": "+593 98 279 4745"
     },
     {
-        "nombre": "Marisqueria Juan Camaron'",
+        "nombre": "Marisquería Juan Camarón",
         "categoria": "Marisco",
         "descripcion": "El mejor marisco fresco.",
-        "lat": -1.0307259865325469, "lon": -79.46928805681226,
-        "contacto": "Sin contacto"
+        "lat": -1.0307259865325469, 
+        "lon": -79.46928805681226,
+        "contacto": "+593 5-275-8049"
     },
     {
-        "nombre": "Chifa miraflores",
+        "nombre": "Chifa Miraflores",
         "categoria": "China",
         "descripcion": "El mejor chaulafan.",
-        "lat": -1.0308692946103661, "lon": -79.4697220794537,
-        "contacto": "Sin contacto"
+        "lat": -1.0308692946103661, 
+        "lon": -79.4697220794537,
+        "contacto": "+593 96 813 2172"
     },
     {
         "nombre": "Mary Mar",
         "categoria": "Marisco",
         "descripcion": "el mejor camaron.",
-        "lat": -1.0309491178809733, "lon": -79.46995912853168,
+        "lat": -1.0309491178809733, 
+        "lon": -79.46995912853168,
+        "contacto": "+593 98 557 8086"
+    },
+    {
+        "nombre": "Chifa \"Muralla\"",
+        "categoria": "China",
+        "descripcion": "El mejor chaulafan mixto.",
+        "lat": -1.0304723891067527, 
+        "lon": -79.46859611245526,
+        "contacto": "+593 99 302 0804"
+    },
+    {
+        "nombre": "La Terraza El Mirador",
+        "categoria": "Restaurante",
+        "descripcion": "Comida variada y picadas nocturnas con gran vista panorámica.",
+        "lat": -1.0264,
+        "lon": -79.4673,
+        "contacto": "+593 98 102 7815"
+    },
+    {
+        "nombre": "Lux Restobar",
+        "categoria": "Restobar",
+        "descripcion": "Bebidas y comida variada al pie de la Ruta del Río.",
+        "lat": -1.0125,
+        "lon": -79.4648,
+        "contacto": "+593 95 906 9328"
+    },
+    {
+        "nombre": "Santorini Restaurant | Quevedo",
+        "categoria": "Restaurante",
+        "descripcion": "Platos locales e internacionales en un ambiente cómodo para cenas.",
+        "lat": -1.0416,
+        "lon": -79.4691,
+        "contacto": "+593 98 921 9597"
+    },
+    {
+        "nombre": "ROOFTOP SPORT BAR",
+        "categoria": "Restobar",
+        "descripcion": "Ambiente deportivo para ver partidos con opciones de piqueos.",
+        "lat": -1.0342,
+        "lon": -79.4741,
+        "contacto": "+593 98 000 6558"
+    },
+    {
+        "nombre": "Chifa Express el original.com",
+        "categoria": "China",
+        "descripcion": "Menú rápido con porciones abundantes de chaulafán y platos combinados.",
+        "lat": -1.0315,
+        "lon": -79.4698,
         "contacto": "Sin contacto"
     },
     {
-        "nombre": "Chifa 'muralla'",
+        "nombre": "Chifa XiangLong",
         "categoria": "China",
-        "descripcion": "El mejor chaulafan mixto.",
-        "lat": -1.0304723891067527, "lon": -79.46859611245526,
+        "descripcion": "Sazón asiática tradicional y atención constante.",
+        "lat": -1.0331,
+        "lon": -79.4752,
+        "contacto": "+593 96 973 2211"
+    },
+    {
+        "nombre": "Chifa China",
+        "categoria": "China",
+        "descripcion": "Opción céntrica y tradicional ideal para almuerzos familiares.",
+        "lat": -1.0258,
+        "lon": -79.4631,
         "contacto": "Sin contacto"
+    },
+    {
+        "nombre": "Pizzería La Fiamma",
+        "categoria": "Pizzería",
+        "descripcion": "Masas de excelente calidad y gran variedad de pizzas artesanales.",
+        "lat": -1.0210,
+        "lon": -79.4625,
+        "contacto": "+593 99 713 6070"
+    },
+    {
+        "nombre": "BOHO GARDEN PLAZA",
+        "categoria": "Restaurante",
+        "descripcion": "Plaza gastronómica con excelente ambiente y variedad de platos en la Ruta del Río.",
+        "lat": -1.0118,
+        "lon": -79.4645,
+        "contacto": "+593 96 314 2601"
+    },
+    {
+        "nombre": "Fritadas de Reina restaurant",
+        "categoria": "Tradicional",
+        "descripcion": "Especialidad en fritadas tradicionales con sazón local criolla.",
+        "lat": -1.0185,
+        "lon": -79.4610,
+        "contacto": "+593 99 473 7623"
     }
 ]
 
