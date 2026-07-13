@@ -135,6 +135,7 @@ negocios = [
         "contacto": "+593 99 473 7623"
     }
 ]
+]
 
 # ⚠️ PEGA AQUÍ TU URL DE GOOGLE APPS SCRIPT QUE COPIASTE EN EL PASO 2
 URL_GOOGLE_SHEETS = "https://script.google.com/macros/s/AKfycbxqQK5YfETyB2NB5op_1dAG8MD7ZPLQ6LUx_jd49SghXN2I-iK_lYeAXNA4JZ6cvf59Sg/exec"
